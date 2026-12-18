@@ -25,4 +25,4 @@ If the match is tied 5–5 after five sets, there is a **single-arrow shoot-off*
 
 ## Following archery events
 
-Archery results and markets for Olympic sports are available on [888Starz](https://888starz.bet/en). Set limits in advance and treat betting as entertainment.
+Results and schedules for international archery events are published by World Archery and the national federations.
